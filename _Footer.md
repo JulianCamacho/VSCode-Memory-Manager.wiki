@@ -1,1 +1,1 @@
-### VSCode Memory Manager
+![](https://img.shields.io/badge/VSCode-Memory%20Manager-blue)
